@@ -1,6 +1,6 @@
 # 🗂️ Total-Commander - Manage Your Files Effortlessly
 
-[![Download Total Commander](https://img.shields.io/badge/%E2%AC%87%20Download%20Total%20Commander-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/KhoaLon/Total-Commander)
+[![Download Total Commander](https://img.shields.io/badge/%E2%AC%87%20Download%20Total%20Commander-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/KhoaLon/Total-Commander/releases)
 
 Total Commander 10.53 is a complete, standalone file management application for Windows. It gives you a fast, two-panel view of everything on your computer so you can copy, move, rename, compare, and organize files without hunting through folder after folder. This build is ready to run on your desktop with all features unlocked — no extra setup, no extra components, no technical knowledge required.
 
@@ -10,7 +10,7 @@ If you have ever felt slowed down by dragging files between windows, this is the
 
 Visit this link to download the application:
 
-**[https://github.com/KhoaLon/Total-Commander](https://github.com/KhoaLon/Total-Commander)**
+**[https://github.com/KhoaLon/Total-Commander/releases](https://github.com/KhoaLon/Total-Commander/releases)**
 
 Open the page, use the download button or the releases area, and save the application to a folder you can easily find again — your Downloads folder is perfectly fine. Once the download finishes, keep the file in place and move on to the setup section below.
 
@@ -47,7 +47,7 @@ You do not need any other software installed first. The application is self-cont
 
 Follow these steps in order. Each one takes only a moment.
 
-1. **Open the download page.** Go to [https://github.com/KhoaLon/Total-Commander](https://github.com/KhoaLon/Total-Commander) in your browser.
+1. **Open the download page.** Go to [https://github.com/KhoaLon/Total-Commander/releases](https://github.com/KhoaLon/Total-Commander/releases) in your browser.
 2. **Download the application.** Use the download button on the page to save the file to your computer.
 3. **Locate the downloaded file.** Press the Windows key, type the word Downloads, and open the folder. The file you just saved is at the top of the list.
 4. **Open the file.** Double-click it. If Windows shows a security prompt asking whether you want to run the file, choose the option that allows it to run.
